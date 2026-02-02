@@ -1,0 +1,4 @@
+{
+  "key": "id",
+  "fields": ["id", "name", "email"]
+}
